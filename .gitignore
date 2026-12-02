@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Gradle / JVM 构建产物
+.gradle/
+build/
+out/
+*.class
